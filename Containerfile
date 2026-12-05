@@ -1,4 +1,4 @@
-FROM quay.io/hummingbird/rust:1.100-builder@sha256:459b8f80ac54b46025240ad1f1f190529fcb5df90b385a04269e34d5efbef528 AS builder
+FROM quay.io/hummingbird/rust:1.100-builder@sha256:c08724a573663e86a016d0132abe8034e0eeac53fd0ce595f449f54017ca1646 AS builder
 WORKDIR /usr/src/app
 COPY Cargo.* .
 COPY src/ src
