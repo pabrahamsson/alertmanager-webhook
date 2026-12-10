@@ -6,6 +6,6 @@ RUN dnf install -y openssl-devel gcc && \
   dnf clean all && \
   cargo build --release
 
-FROM quay.io/hummingbird/core-runtime:latest-openssl@sha256:3a684e9a272a1f56d5455546bea9946289aeb73e5a8db4fb34eca3f72cf2572f
+FROM quay.io/hummingbird/core-runtime:latest-openssl@sha256:5520b45f8ca0983878a9d668e31be1db93d2aad272258f085b0922ae5c6194ea
 COPY --from=builder /usr/src/app/target/release/alertmanager-webhook /usr/local/bin/alertmanager-webhook
 ENTRYPOINT ["alertmanager-webhook"]
