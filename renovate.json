@@ -6,6 +6,13 @@
     "security:openssf-scorecard"
   ],
   "timezone": "America/New_York",
+  "packageRules": [
+    {
+      "description": "Use fix, not chore, for what ends up in the image, so release-please makes a release",
+      "matchManagers": ["dockerfile", "cargo"],
+      "semanticCommitType": "fix"
+    }
+  ],
   "kubernetes": {
     "managerFilePatterns": [
       "/^\\.tekton/pipelinerun\\.yaml$/",
