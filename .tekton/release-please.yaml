@@ -7,8 +7,11 @@ metadata:
     pipelinesascode.tekton.dev/on-event: "[push]"
     pipelinesascode.tekton.dev/on-target-branch: "[main]"
     pipelinesascode.tekton.dev/max-keep-runs: "10"
-    pipelinesascode.tekton.dev/on-path-changed: "[Cargo.*, src/*.rs, Containerfile]"
 spec:
+  taskRunTemplate:
+    serviceAccountName: ci-runner
+    podTemplate:
+      automountServiceAccountToken: false
   params:
     - name: repo_name
       value: "{{ repo_name }}"
