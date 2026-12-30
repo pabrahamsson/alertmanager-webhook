@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.13.6](https://github.com/pabrahamsson/alertmanager-webhook/compare/alertmanager-webhook-v0.13.5...alertmanager-webhook-v0.13.6) (2026-12-30)
+
+
+### Bug Fixes
+
+* **deps:** update quay.io/hummingbird/core-runtime:latest-openssl docker digest to 343a3fb ([#683](https://github.com/pabrahamsson/alertmanager-webhook/issues/683)) ([4581e8e](https://github.com/pabrahamsson/alertmanager-webhook/commit/4581e8e687a21e7c2ef6e3e8ee20214f18447aae))
+* **deps:** update quay.io/hummingbird/rust:1.100-builder docker digest to ae07b9e ([#684](https://github.com/pabrahamsson/alertmanager-webhook/issues/684)) ([eb083c0](https://github.com/pabrahamsson/alertmanager-webhook/commit/eb083c04823742a5411f6e83db73b7962ed23c07))
+
 ## [0.13.5](https://github.com/pabrahamsson/alertmanager-webhook/compare/alertmanager-webhook-v0.13.4...alertmanager-webhook-v0.13.5) (2026-11-07)
 
 
