@@ -1,5 +1,15 @@
 # Changelog
 
+## [0.13.7](https://github.com/pabrahamsson/alertmanager-webhook/compare/alertmanager-webhook-v0.13.6...alertmanager-webhook-v0.13.7) (2027-01-01)
+
+
+### Bug Fixes
+
+* **deps:** update quay.io/hummingbird/rust docker tag to v1.101 ([#689](https://github.com/pabrahamsson/alertmanager-webhook/issues/689)) ([9ddb75d](https://github.com/pabrahamsson/alertmanager-webhook/commit/9ddb75d00528cb3c1b4a95ca5091c473e5e7fa92))
+* **deps:** update rust crate reqwest to v0.13.6 ([#686](https://github.com/pabrahamsson/alertmanager-webhook/issues/686)) ([609f4d2](https://github.com/pabrahamsson/alertmanager-webhook/commit/609f4d21342d5803b999f10d3b94968a7e1e816f))
+* **deps:** update rust crate serde_json to v1.0.158 ([#687](https://github.com/pabrahamsson/alertmanager-webhook/issues/687)) ([bfa1a2d](https://github.com/pabrahamsson/alertmanager-webhook/commit/bfa1a2d3e14eec6b181f5ea1682459d3ee85c3b9))
+* **deps:** update rust crate tokio to v1.55.1 ([#688](https://github.com/pabrahamsson/alertmanager-webhook/issues/688)) ([d3366a8](https://github.com/pabrahamsson/alertmanager-webhook/commit/d3366a8e6f3af8b5f1f6a191e3b8c9eef0e1c583))
+
 ## [0.13.6](https://github.com/pabrahamsson/alertmanager-webhook/compare/alertmanager-webhook-v0.13.5...alertmanager-webhook-v0.13.6) (2026-12-30)
 
 
